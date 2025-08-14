@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Latihan web04</title>
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script src="asset/js/bootstrap.bundle.min.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm">
+        <a class="navbar-brand" href="#" style="padding-left: 10%">
+          <img class="logo" src="asset/img/lanmak-logo.png" />
+        </a>
+
+        <button
+          style="margin-right: 10%"
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+          style="align-items: right; padding-right: 10%"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#homeid">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tentang-kamiid">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#solusiid">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kontakid">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <hr />
+
+    <div class="home" id="homeid">
+      <div class="teks-tangan">
+        <div>
+          <h3 style="font-weight: bold">
+            Pengrajin Patung<br />
+            Lanmak Studio
+          </h3>
+          <img class="patung-tangan-home" src="asset/img/patung-tangan.jpeg" />
+        </div>
+        <div>
+          <p class="teks-home">
+            Lanmak Studio adalah pengrajin patung yang telah banyak memiliki
+            pengalaman dalam membuat patung untuk keperluan monumen, lanskap dan
+            taman, maskot event dan brand komersial, juga patung untuk dekorasi
+            rumah dan hotel. Beroperasi sejak tahun 1998, Lanmak Studio melayani
+            jasa pembuatan patung fiber dan logam berkualitas dengan harga
+            terjangkau. Studio patung kami dioperasikan oleh tim seniman dan
+            tukang patung ahli yang sangat berpengalaman, memiliki ketrampilan
+            tinggi, selalu menjaga ketelitian, serta memperhatikan setiap detail
+            dalam menangani semua pekerjaan patung.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tentang-kami" id="tentang-kamiid">
+      <a href="#homeid" target="_blank" style="color: rgb(94, 93, 93)"
+        >Tentang Kami</a
+      >
+      <div class="container text-center; text-light">
+        <div class="row">
+          <div class="col-md-6">
+            <h3
+              style="
+                font-weight: bold;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular',
+                  'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana,
+                  sans-serif;
+              "
+            >
+              Studio Patung dan Karya Seni
+            </h3>
+            <p style="text-align: justify">
+              Lanmak Studio adalah tempat pembuatan patung dan elemen estetik
+              terkemuka yang berlokasi di Yogyakarta. Kami berspesialisasi dalam
+              membuat patung, ornamen, tugu dan seni relief dinding khusus
+              dengan fokus pada seni yang bermakna dan menonjolkan estetika.
+              Perusahaan kami memiliki pengalaman 25 tahun dalam menyediakan
+              layanan pembuatan patung dan karya seni kepada klien yang dibuat
+              sesuai dengan spesifikasi dan keinginan mereka. Kami fokus
+              terhadap detail dan selalu berkomitmen pada kepuasan pelanggan.
+              Dengan tim pematung elit, kami menjamin bahwa setiap karya seni
+              yang kami hasilkan memiliki kualitas tertinggi dan akan memberikan
+              kenangan seumur hidup.
+            </p>
+          </div>
+
+          <div class="col-md-6">
+            <br /><br />
+            <div id="carouselExample" class="carousel slide">
+              <div class="carousel-inner">
+                <div class="carousel-item active" style="max-width: 400px">
+                  <img
+                    src="asset/img/patung15.jpeg"
+                    class="d-block w-100"
+                    alt="sapi"
+                  />
+                </div>
+                <div class="carousel-item" style="max-width: 400px">
+                  <img
+                    src="asset/img/patung9.jpeg"
+                    class="d-block w-100"
+                    alt="ungu"
+                  />
+                </div>
+                <div class="carousel-item" style="max-width: 400px">
+                  <img
+                    src="asset/img/patung16.jpeg"
+                    class="d-block w-100"
+                    alt="biru"
+                  />
+                </div>
+              </div>
+
+              <button
+                style="max-width: 400px"
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExample"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExample"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br /><br />
+    </div>
+
+    <div class="solusi-kebutuhan" id="solusiid">
+      <div class="teks-solusi">
+        <a
+          href="https://api.whatsapp.com/send/?phone=6281804156857&text=Hello%0D%0ASaya+ingin+bertanya+mengenai++Pengrajin+Patung%3A+Jasa+Pembuatan+Patung+Lanmak+Studio&type=phone_number&app_absent=0"
+          style="color: rgb(94, 93, 93)"
+          >Solusi Kebutuhan Anda</a
+        >
+        <h3
+          style="
+            font-weight: bold;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+              'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+          "
+        >
+          Jasa Pembuatan Patung
+        </h3>
+        <p>
+          Kami memiliki keahlian, rekam jejak, dan kualifikasi untuk mendukung
+          pekerjaan pembuatan dan pendirian semua jenis patung, bahkan di lokasi
+          terpencil sekalipun di Indonesia.
+        </p>
+        <img class="patung-tangan-home" src="asset/img/patung8.jpeg" />
+      </div>
+
+      <div class="container text-center" style="padding-top: 2%">
+        <div class="row">
+          <div class="col">
+            <h4 style="font-weight: bold">Proses Pemesanan Patung</h4>
+            <br />
+            <p>
+              Tim berpengalaman kami, siap berdiskusi untuk membantu menentukan
+              pilihan terbaik untuk patung yang ingin Anda pesan.
+            </p>
+            <a
+              href="https://api.whatsapp.com/send/?phone=6281804156857&text=Hello%0D%0ASaya+ingin+bertanya+mengenai++Pengrajin+Patung%3A+Jasa+Pembuatan+Patung+Lanmak+Studio&type=phone_number&app_absent=0"
+              target="_blank"
+              class="btn-whatsapp"
+              >Temui Tim Kami</a
+            >
+            <br />
+          </div>
+          <div class="col">
+            <h4 style="font-weight: bold">Proses Pembuatan Patung</h4>
+            <br />
+            <p>
+              Kami selalu meningkatkan kemampuan teknis dan pengetahuan bahan
+              untuk menghasilkan patung dengan kualitas terbaik.
+            </p>
+            <a href="#kontakid" target="_blank" class="btn-whatsapp"
+              >Prosedur Pembuatan Patung</a
+            >
+          </div>
+          <div class="col">
+            <h4 style="font-weight: bold">Jasa Patung Custom</h4>
+            <br />
+            <p>
+              Tim kami akan selalu mendengar dan memahami setiap kebutuhan Anda,
+              untuk bersama-sama, menghasilkan patung sesuai harapan dan standar
+              kualitas yang Anda inginkan.
+            </p>
+            <a href="#kontakid" target="_blank" class="btn-whatsapp"
+              >Lebih Jauh Terkait Layanan Patung Custom</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proyek-terbaru">
+      <div class="teks-solusi">
+        <h3
+          style="
+            font-weight: bold;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+              'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: black;
+          "
+        >
+          Proyek Yang Telah Selesai
+        </h3>
+        <div
+          id="carouselExampleAutoplaying"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="asset/img/patung1.jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <p>Patung1</p>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="asset/img/patung2.jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <p>patung2</p>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="asset/img/patung3.jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <p>Patung3</p>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="asset/img/patung4.jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <p>Patung4</p>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="asset/img/patung6.jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <p>Patung5</p>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="asset/img/patung14.jpeg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <p>Patung6</p>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="lokasi">
+      <div class="teks-lokasi">
+        <h1 style="font-weight: bold" class="text-light">
+          Pengrajin Patung Terpercaya
+        </h1>
+        <p class="text-light">
+          Selama 25 tahun, Jasa pembuatan patung Lanmak Studio telah menjadi
+          mitra terpercaya bagi museum, kontraktor, pengembang kawasan,
+          perusahaan BUMN, perusahaan swasta, amusement park, instansi
+          pemerintah dan militer, bahkan rumah ibadah serta individu di berbagai
+          tempat di Indonesia, untuk menyediakan patung yang mereka butuhkan.
+        </p>
+        <a
+          href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x2e7a57557fd18613:0xc29154d499c25378?source=g.page.default"
+          target="_blank"
+          class="btn-lokasi"
+          style="color: rgb(255, 255, 255)"
+          >Kunjungi Lokasi Kami</a
+        >
+      </div>
+    </div>
+
+    <div class="kontak" id="kontakid">
+      <div class="container text-center">
+        <div class="row">
+          <div class="col">
+            <h5 style="font-weight: bold">Pengrajin Patung Jogja</h5>
+            <p style="text-align: left">
+              Penyedia jasa pembuatan patung berpengalaman di Jogja dengan
+              spesialisasi bahan fiberglass resin, pasir silika resin,
+              aluminium, tembaga, kuningan, dan perunggu. Siapapun dan dimanapun
+              Anda, kami adalah partner terbaik untuk menangani pembuatan patung
+              yang Anda butuhkan.
+            </p>
+          </div>
+          <div class="col">
+            <h5 style="font-weight: bold">Kontak</h5>
+            <ul class="list-group list-group-flush" style="text-align: left">
+              <li class="list-group-item">Tel: 0818 0415 6857</li>
+              <li class="list-group-item">Email: lanmakstudio@gmail.com</li>
+              <li class="list-group-item">
+                Alamat: Jalan Padokan, Gg. Timur Jembatan No.6, Dsn. Cemplung
+                Lor RT 01, Padokan lor, Tirtonirmolo, Kasihan, Bantul,
+                Yogyakarta 55181
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>
+        Copyright © 2025 Pengrajin patung, Jasa Pembuatan Patung Lanmak Studio
+        |<br />
+        Powered by Patung Jogja
+      </div>
+    </footer>
+
+    <script>
+      // Bikin semua link dengan href diawali '#' jadi scroll halus
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault(); // biar tidak langsung loncat
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth", // scroll halus
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
