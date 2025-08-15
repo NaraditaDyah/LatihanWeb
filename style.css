@@ -51,7 +51,7 @@
   color: white;
 }
 
-.judul-web {
+/*.judul-web {
   margin: 0 auto;
   text-align: center;
   padding: 20px 0;
@@ -60,7 +60,7 @@
   justify-content: center;
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   font-size: 40px;
-}
+}*/
 
 .home{
 width: 100%;
@@ -126,11 +126,12 @@ overflow: hidden;
 .tentang-kami .col {
   display: flex;
   flex-direction: column;
-  justify-content: center; 
+  justify-content: center;
+
 }
 
 .tentang-kami .carousel{
-    max-width: 400px; 
+    max-width: 300px; 
   margin: auto;
 }
 
